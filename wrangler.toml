@@ -1,0 +1,8 @@
+name = "busquebuy"
+compatibility_date = "2025-06-28"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "busquebuy-db"
+database_id = "491b5617-79d6-4da8-89f8-6390654e517b"

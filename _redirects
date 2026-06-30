@@ -1,0 +1,2 @@
+# Redirect /admin to index.html for SPA routing
+/admin /index.html 200
